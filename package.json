@@ -1,0 +1,13 @@
+{
+  "name": "zkvet",
+  "version": "0.0.1",
+  "description": "Vet Circom circuits: negative tests, under-constrained signal checks, and deterministic composition",
+  "main": "index.js",
+  "license": "MIT",
+  "author": "kryyo1441",
+  "keywords": ["circom", "zk", "zero-knowledge", "circuits", "security"],
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+    "type": "commonjs"
+}

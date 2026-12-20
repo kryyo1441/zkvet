@@ -5,9 +5,18 @@
   "main": "index.js",
   "license": "MIT",
   "author": "kryyo1441",
-  "keywords": ["circom", "zk", "zero-knowledge", "circuits", "security"],
+  "keywords": [
+    "circom",
+    "zk",
+    "zero-knowledge",
+    "circuits",
+    "security"
+  ],
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-    "type": "commonjs"
+  "type": "commonjs",
+  "devDependencies": {
+    "snarkjs": "0.8.1"
+  }
 }
